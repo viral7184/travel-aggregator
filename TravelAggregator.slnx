@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TravelAggregator.Domain.Tests/TravelAggregator.Domain.Tests.csproj" />
+  <Project Path="TravelAggregator.Domain/TravelAggregator.Domain.csproj" />
+</Solution>

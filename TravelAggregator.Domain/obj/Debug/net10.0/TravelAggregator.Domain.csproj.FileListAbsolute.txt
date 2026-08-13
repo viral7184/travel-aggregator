@@ -1,0 +1,12 @@
+/workspaces/travel-aggregator/TravelAggregator.Domain/bin/Debug/net10.0/TravelAggregator.Domain.deps.json
+/workspaces/travel-aggregator/TravelAggregator.Domain/bin/Debug/net10.0/TravelAggregator.Domain.dll
+/workspaces/travel-aggregator/TravelAggregator.Domain/bin/Debug/net10.0/TravelAggregator.Domain.pdb
+/workspaces/travel-aggregator/TravelAggregator.Domain/obj/Debug/net10.0/TravelAggregator.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/travel-aggregator/TravelAggregator.Domain/obj/Debug/net10.0/TravelAggregator.Domain.AssemblyInfoInputs.cache
+/workspaces/travel-aggregator/TravelAggregator.Domain/obj/Debug/net10.0/TravelAggregator.Domain.AssemblyInfo.cs
+/workspaces/travel-aggregator/TravelAggregator.Domain/obj/Debug/net10.0/TravelAggregator.Domain.csproj.CoreCompileInputs.cache
+/workspaces/travel-aggregator/TravelAggregator.Domain/obj/Debug/net10.0/TravelAggregator.Domain.sourcelink.json
+/workspaces/travel-aggregator/TravelAggregator.Domain/obj/Debug/net10.0/TravelAggregator.Domain.dll
+/workspaces/travel-aggregator/TravelAggregator.Domain/obj/Debug/net10.0/refint/TravelAggregator.Domain.dll
+/workspaces/travel-aggregator/TravelAggregator.Domain/obj/Debug/net10.0/TravelAggregator.Domain.pdb
+/workspaces/travel-aggregator/TravelAggregator.Domain/obj/Debug/net10.0/ref/TravelAggregator.Domain.dll
