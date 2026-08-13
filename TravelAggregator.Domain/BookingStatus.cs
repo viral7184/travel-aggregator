@@ -15,5 +15,5 @@ public static class BookingStatusExtensions
         BookingStatus.Pending => "Awaiting supplier confirmation",
         BookingStatus.Cancelled => "Booking cancelled",
         _ => "Unknown status"
-    };
+    };  
 }

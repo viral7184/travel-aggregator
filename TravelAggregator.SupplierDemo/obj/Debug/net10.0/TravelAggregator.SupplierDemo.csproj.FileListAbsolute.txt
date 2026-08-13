@@ -1,0 +1,15 @@
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/bin/Debug/net10.0/TravelAggregator.SupplierDemo
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/bin/Debug/net10.0/TravelAggregator.SupplierDemo.deps.json
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/bin/Debug/net10.0/TravelAggregator.SupplierDemo.runtimeconfig.json
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/bin/Debug/net10.0/TravelAggregator.SupplierDemo.dll
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/bin/Debug/net10.0/TravelAggregator.SupplierDemo.pdb
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/TravelAggregator.SupplierDemo.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/TravelAggregator.SupplierDemo.AssemblyInfoInputs.cache
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/TravelAggregator.SupplierDemo.AssemblyInfo.cs
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/TravelAggregator.SupplierDemo.csproj.CoreCompileInputs.cache
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/TravelAggregator.SupplierDemo.sourcelink.json
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/TravelAggregator.SupplierDemo.dll
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/refint/TravelAggregator.SupplierDemo.dll
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/TravelAggregator.SupplierDemo.pdb
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/TravelAggregator.SupplierDemo.genruntimeconfig.cache
+/workspaces/travel-aggregator/TravelAggregator.SupplierDemo/obj/Debug/net10.0/ref/TravelAggregator.SupplierDemo.dll
