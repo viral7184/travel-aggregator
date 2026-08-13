@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TravelAggregator.Domain.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25def81a2696a531240cb5cbdd804a71e048b85e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09ae9d984ab3b302320f34b39ba9dff9a5ae4f10")]
 [assembly: System.Reflection.AssemblyProductAttribute("TravelAggregator.Domain.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TravelAggregator.Domain.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
